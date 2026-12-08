@@ -625,9 +625,8 @@ export default function App() {
           </section>
 
           {/* FOOTER */}
-          <footer className="pt-8 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs text-slate-500">
-            <p>© 2026 Sriram Supreeth Divi. Built with React &amp; Tailwind CSS.</p>
-            <p>{PROFILE.location}</p>
+          <footer className="pt-8 border-t border-slate-200 text-xs text-slate-500">
+            <p>© 2026 Sriram Supreeth Divi.</p>
           </footer>
         </div>
       </main>
