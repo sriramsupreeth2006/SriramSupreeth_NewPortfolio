@@ -42,11 +42,9 @@ export const PROFILE = {
   tagline:
     'Dynamic student leader and data enthusiast skilled in transforming raw, multi-source datasets into actionable visual insights using Python, SQL, and Power BI.',
   location: 'Hyderabad, India',
-  fullAddress: 'Hyderabad, India 500051',
   cgpa: '9.29 CGPA',
   honors: 'B.Tech Honors',
   email: 'sriram.supreethd@gmail.com',
-  phone: '+91 9440069468',
   linkedin: 'https://www.linkedin.com/in/sriram-supreeth-divi',
   linkedinLabel: 'linkedin.com/in/sriram-supreeth-divi',
   github: 'https://github.com/sriramsupreeth2006',

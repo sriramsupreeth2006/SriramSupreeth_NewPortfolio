@@ -33,7 +33,7 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
     const lines = [
       `${PROFILE.name.toUpperCase()}`,
       `${PROFILE.role}`,
-      `${PROFILE.fullAddress} | ${PROFILE.phone} | ${PROFILE.email}`,
+      `${PROFILE.location} | ${PROFILE.email}`,
       `LinkedIn: ${PROFILE.linkedin} | GitHub: ${PROFILE.github}`,
       '',
       'SUMMARY',
@@ -125,7 +125,7 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
             <h4 className="font-display text-xl font-bold text-slate-900">{PROFILE.name}</h4>
             <p className="text-slate-600 font-medium mt-0.5">{PROFILE.role}</p>
             <p className="text-xs text-slate-500 mt-1.5">
-              {PROFILE.fullAddress} · {PROFILE.phone} · {PROFILE.email}
+              {PROFILE.location} · {PROFILE.email}
             </p>
           </div>
 

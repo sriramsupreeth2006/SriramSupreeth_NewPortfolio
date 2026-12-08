@@ -16,7 +16,6 @@ import {
   Linkedin,
   Mail,
   MapPin,
-  Phone,
 } from 'lucide-react';
 import {
   ABOUT_NARRATIVE,
@@ -589,7 +588,7 @@ export default function App() {
               </div>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
               <div className="flex items-center justify-between gap-2 rounded-lg border border-slate-200 bg-[#F8FAFC] px-4 py-3.5">
                 <a
                   href={`mailto:${PROFILE.email}`}
@@ -618,17 +617,9 @@ export default function App() {
                 </button>
               </div>
 
-              <a
-                href={`tel:${PROFILE.phone.replace(/\s+/g, '')}`}
-                className="flex items-center gap-2.5 rounded-lg border border-slate-200 bg-[#F8FAFC] px-4 py-3.5 text-slate-800 hover:text-[#2D6A6E] font-medium font-mono tabular-nums"
-              >
-                <Phone className="w-4 h-4 text-[#2D6A6E] shrink-0" />
-                <span>{PROFILE.phone}</span>
-              </a>
-
               <div className="flex items-center gap-2.5 rounded-lg border border-slate-200 bg-[#F8FAFC] px-4 py-3.5 text-slate-700">
                 <MapPin className="w-4 h-4 text-[#2D6A6E] shrink-0" />
-                <span>{PROFILE.fullAddress}</span>
+                <span>{PROFILE.location}</span>
               </div>
             </div>
           </section>
